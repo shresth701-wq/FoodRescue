@@ -19,7 +19,7 @@ import {
 } from "lucide-react";
 import "./VolunteerDashboard.css";
 
-const API_URL = "http://https://foodrescue-m4jm.onrender.com/api";
+const API_URL = "https://foodrescue-m4jm.onrender.com/api";
 
 const getToken = () => localStorage.getItem("foodrescueToken");
 

@@ -14,7 +14,7 @@ import {
 } from "lucide-react";
 import "./Auth.css";
 
-const API = "http://https://foodrescue-m4jm.onrender.com/api";
+const API = "https://foodrescue-m4jm.onrender.com/api";
 
 function Login() {
     const navigate = useNavigate();
