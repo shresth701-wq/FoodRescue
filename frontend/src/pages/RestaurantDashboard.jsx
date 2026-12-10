@@ -9,7 +9,7 @@ import {
 } from "lucide-react";
 import "./RestaurantDashboard.css";
 
-const API = "http://localhost:5000/api";
+const API = "http://https://foodrescue-m4jm.onrender.com/api";
 
 const emptyForm = {
     title: "",

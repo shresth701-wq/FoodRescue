@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import axios from "axios";
 import "./AdminDashboard.css";
 
-const API = "http://localhost:5000/api";
+const API = "http://https://foodrescue-m4jm.onrender.com/api";
 
 function AdminDashboard() {
     const [stats, setStats] = useState(null);

@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 import "./Auth.css";
 
-const API = "http://localhost:5000/api";
+const API = "http://https://foodrescue-m4jm.onrender.com/api";
 
 function Register() {
     const navigate = useNavigate();
