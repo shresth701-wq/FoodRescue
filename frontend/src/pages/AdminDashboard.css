@@ -1,0 +1,259 @@
+
+.admin-dashboard {
+    min-height: 100vh;
+    background: #f4f8f5;
+    font-family: Arial, sans-serif;
+}
+
+.admin-header {
+    background: #145c38;
+    color: white;
+    padding: 22px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.admin-header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.admin-header p {
+    margin: 5px 0 0;
+    color: #d5e9dc;
+}
+
+.admin-header button {
+    background: white;
+    color: #145c38;
+    border: none;
+    padding: 11px 22px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.admin-content {
+    padding: 35px 5%;
+}
+
+.admin-content h2 {
+    color: #174b32;
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.admin-content > p {
+    color: #718078;
+    margin-bottom: 28px;
+}
+
+.admin-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.admin-stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 13px;
+    border: 1px solid #e2ebe4;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+}
+
+.admin-stat-card h3 {
+    color: #718078;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0 0 15px;
+}
+
+.admin-stat-card strong {
+    color: #145c38;
+    font-size: 32px;
+}
+
+@media (max-width: 900px) {
+    .admin-stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .admin-stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-header {
+        padding: 18px;
+    }
+}
+
+.admin-users-section {
+    margin-top: 45px;
+}
+
+.admin-users-section h2 {
+    color: #174b32;
+    margin-bottom: 8px;
+}
+
+.admin-users-section > p {
+    color: #718078;
+    margin-bottom: 22px;
+}
+
+.admin-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border-radius: 12px;
+    border: 1px solid #e2ebe4;
+}
+
+.admin-users-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.admin-users-table th,
+.admin-users-table td {
+    padding: 16px;
+    border-bottom: 1px solid #edf1ee;
+    white-space: nowrap;
+}
+
+.admin-users-table th {
+    background: #eaf3ed;
+    color: #174b32;
+    font-size: 14px;
+}
+
+.admin-users-table td {
+    color: #46534b;
+    font-size: 14px;
+}
+
+.user-active {
+    color: #16834b;
+    font-weight: bold;
+}
+
+.user-inactive {
+    color: #d04444;
+    font-weight: bold;
+}
+
+.activate-btn,
+.deactivate-btn {
+    border: none;
+    padding: 9px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.activate-btn {
+    background: #dff5e7;
+    color: #16834b;
+}
+
+.deactivate-btn {
+    background: #fde8e8;
+    color: #c03939;
+}
+
+.activate-btn:disabled,
+.deactivate-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.admin-users-section {
+    margin-top: 45px;
+}
+
+.admin-users-section h2 {
+    color: #174b32;
+    margin-bottom: 8px;
+}
+
+.admin-users-section > p {
+    color: #718078;
+    margin-bottom: 22px;
+}
+
+.admin-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border-radius: 12px;
+    border: 1px solid #e2ebe4;
+}
+
+.admin-users-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.admin-users-table th,
+.admin-users-table td {
+    padding: 16px;
+    border-bottom: 1px solid #edf1ee;
+    white-space: nowrap;
+}
+
+.admin-users-table th {
+    background: #eaf3ed;
+    color: #174b32;
+    font-size: 14px;
+}
+
+.admin-users-table td {
+    color: #46534b;
+    font-size: 14px;
+}
+
+.admin-users-table tbody tr:hover {
+    background: #f7faf8;
+}
+
+.user-active {
+    color: #16834b;
+    font-weight: bold;
+}
+
+.user-inactive {
+    color: #d04444;
+    font-weight: bold;
+}
+
+.activate-btn,
+.deactivate-btn {
+    border: none;
+    padding: 9px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.activate-btn {
+    background: #dff5e7;
+    color: #16834b;
+}
+
+.deactivate-btn {
+    background: #fde8e8;
+    color: #c03939;
+}
+
+.activate-btn:disabled,
+.deactivate-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+

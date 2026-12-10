@@ -1,0 +1,802 @@
+
+* {
+    box-sizing: border-box;
+}
+
+.ngo-layout {
+    min-height: 100vh;
+    display: flex;
+    background: #f6f8f4;
+    color: #173d2b;
+    font-family: "DM Sans", sans-serif;
+}
+
+.ngo-sidebar {
+    width: 250px;
+    min-height: 100vh;
+    background: #fff;
+    border-right: 1px solid #e9eee7;
+    padding: 28px 18px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.ngo-brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    font-size: 21px;
+    color: #174c31;
+    margin-bottom: 55px;
+    padding: 0 8px;
+}
+
+.ngo-brand > span {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    background: #e3f2e6;
+    color: #24804a;
+    display: grid;
+    place-items: center;
+}
+
+.ngo-sidebar-label {
+    font-size: 11px;
+    font-weight: 800;
+    color: #9aa79d;
+    letter-spacing: 1.5px;
+    padding: 0 12px;
+    margin-bottom: 13px;
+}
+
+.ngo-nav-item {
+    width: 100%;
+    border: none;
+    background: transparent;
+    color: #718075;
+    padding: 14px 13px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 7px;
+    text-align: left;
+}
+
+.ngo-nav-item:hover,
+.ngo-nav-item.active {
+    background: #eaf4e9;
+    color: #247a46;
+}
+
+.ngo-nav-count {
+    margin-left: auto;
+    background: #247a46;
+    color: white;
+    border-radius: 20px;
+    padding: 2px 8px;
+    font-size: 11px;
+}
+
+.ngo-sidebar-bottom {
+    margin-top: auto;
+    border-top: 1px solid #edf0e9;
+    padding-top: 20px;
+}
+
+.ngo-profile {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 8px;
+    margin-bottom: 15px;
+}
+
+.ngo-avatar {
+    width: 39px;
+    height: 39px;
+    background: #e3f2e6;
+    color: #247a46;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    font-weight: 800;
+}
+
+.ngo-profile div:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.ngo-profile strong {
+    font-size: 13px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.ngo-profile small {
+    color: #89958c;
+    font-size: 11px;
+}
+
+.ngo-logout {
+    width: 100%;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    border: none;
+    border-radius: 9px;
+    background: transparent;
+    color: #c14c4c;
+    font-weight: 700;
+    text-align: left;
+}
+
+.ngo-logout:hover {
+    background: #fff0ef;
+}
+
+.ngo-main {
+    flex: 1;
+    min-width: 0;
+    padding: 30px 38px;
+}
+
+.ngo-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    gap: 15px;
+}
+
+.ngo-eyebrow,
+.ngo-welcome > div:first-child > span {
+    color: #31834d;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.ngo-topbar h1 {
+    font-size: 27px;
+    margin-top: 7px;
+    letter-spacing: -0.7px;
+}
+
+.ngo-refresh {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 16px;
+    border: 1px solid #dce7dc;
+    border-radius: 9px;
+    background: white;
+    color: #247a46;
+    font-weight: 700;
+}
+
+.ngo-refresh:hover {
+    background: #eaf4e9;
+}
+
+.ngo-welcome {
+    background: linear-gradient(110deg, #194b30, #2c8050);
+    color: white;
+    padding: 29px 32px;
+    border-radius: 17px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.ngo-welcome > div:first-child > span {
+    color: #b7dfbd;
+}
+
+.ngo-welcome h2 {
+    font-size: 26px;
+    margin: 11px 0 8px;
+}
+
+.ngo-welcome p {
+    color: #d5e8d8;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.ngo-welcome-icon {
+    font-size: 55px;
+    padding: 15px;
+    background: #ffffff18;
+    border-radius: 18px;
+}
+
+.ngo-notice {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 16px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.ngo-notice.success {
+    background: #e8f6eb;
+    color: #217344;
+}
+
+.ngo-notice.error {
+    background: #fff0ef;
+    color: #b33d3d;
+}
+
+.ngo-notice span {
+    flex: 1;
+}
+
+.ngo-notice button {
+    border: none;
+    background: transparent;
+    color: inherit;
+    display: flex;
+    cursor: pointer;
+}
+
+.ngo-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 17px;
+    margin-bottom: 34px;
+}
+
+.ngo-stat-card {
+    background: white;
+    border: 1px solid #edf0e9;
+    padding: 19px;
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.ngo-stat-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+}
+
+.ngo-stat-icon.green {
+    background: #e6f4e7;
+    color: #27804a;
+}
+
+.ngo-stat-icon.orange {
+    background: #fff1dc;
+    color: #d18b2d;
+}
+
+.ngo-stat-icon.blue {
+    background: #e5f0ff;
+    color: #3977c4;
+}
+
+.ngo-stat-icon.purple {
+    background: #f0e9ff;
+    color: #8060bd;
+}
+
+.ngo-stat-card > div:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.ngo-stat-card span {
+    color: #879188;
+    font-size: 12px;
+}
+
+.ngo-stat-card strong {
+    font-size: 25px;
+}
+
+.ngo-content-section {
+    margin-top: 10px;
+}
+
+.ngo-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 23px;
+}
+
+.ngo-section-heading h2 {
+    font-size: 21px;
+    margin-bottom: 6px;
+}
+
+.ngo-section-heading p {
+    color: #849087;
+    font-size: 13px;
+}
+
+.ngo-search {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    background: white;
+    border: 1px solid #e2e9e0;
+    border-radius: 9px;
+    padding: 0 13px;
+    width: min(360px, 100%);
+    color: #849087;
+}
+
+.ngo-search input {
+    width: 100%;
+    border: none;
+    outline: none;
+    padding: 13px 0;
+    background: transparent;
+    font: inherit;
+    font-size: 12px;
+    color: #173d2b;
+}
+
+.ngo-food-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.ngo-food-card {
+    background: white;
+    border: 1px solid #e9eee7;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.2s;
+}
+
+.ngo-food-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px #234a3210;
+}
+
+.ngo-food-image {
+    height: 155px;
+    background: linear-gradient(135deg, #e4f1df, #c5dfbc);
+    position: relative;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+}
+
+.ngo-food-image > span:first-child {
+    font-size: 65px;
+}
+
+.ngo-food-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.ngo-available-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: #e8f6eb;
+    color: #247a46;
+    border-radius: 20px;
+    padding: 6px 10px;
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.ngo-food-body {
+    padding: 19px;
+}
+
+.ngo-food-category {
+    color: #31834d;
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.7px;
+}
+
+.ngo-food-body h3 {
+    font-size: 18px;
+    margin: 8px 0;
+}
+
+.ngo-food-description {
+    color: #829087;
+    font-size: 12px;
+    line-height: 1.6;
+    min-height: 39px;
+}
+
+.ngo-food-details {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 16px 0;
+    margin-top: 12px;
+    border-top: 1px solid #edf0e9;
+}
+
+.ngo-food-details span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #68776d;
+    font-size: 12px;
+}
+
+.ngo-food-details svg {
+    color: #31834d;
+    flex-shrink: 0;
+}
+
+.ngo-request-form {
+    border-top: 1px solid #edf0e9;
+    padding-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.ngo-request-form label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #31523e;
+}
+
+.ngo-request-form input,
+.ngo-request-form textarea {
+    width: 100%;
+    border: 1px solid #dce7dc;
+    border-radius: 8px;
+    padding: 11px;
+    font: inherit;
+    font-size: 13px;
+    outline: none;
+    resize: vertical;
+}
+
+.ngo-request-form input:focus,
+.ngo-request-form textarea:focus {
+    border-color: #31834d;
+    box-shadow: 0 0 0 3px #31834d15;
+}
+
+.ngo-request-btn {
+    border: none;
+    border-radius: 8px;
+    background: #247a46;
+    color: white;
+    padding: 12px 15px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.ngo-request-btn:hover {
+    background: #185d35;
+}
+
+.ngo-request-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.ngo-empty {
+    background: white;
+    border: 1px dashed #d8e4d7;
+    border-radius: 14px;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.ngo-empty > div {
+    font-size: 48px;
+    margin-bottom: 14px;
+}
+
+.ngo-empty h3 {
+    margin-bottom: 8px;
+}
+
+.ngo-empty p {
+    color: #879188;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.ngo-empty .ngo-request-btn {
+    display: inline-block;
+}
+
+.ngo-requests-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.ngo-request-card {
+    background: white;
+    border: 1px solid #e9eee7;
+    border-radius: 13px;
+    padding: 21px;
+    display: grid;
+    grid-template-columns: minmax(180px, 1.5fr) 1fr 1fr;
+    gap: 18px;
+    align-items: center;
+}
+
+.ngo-request-info {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-width: 0;
+}
+
+.ngo-request-food-icon {
+    width: 47px;
+    height: 47px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    background: #eaf4e9;
+    border-radius: 12px;
+    font-size: 25px;
+}
+
+.ngo-request-info h3 {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.ngo-request-info p,
+.ngo-request-info small {
+    color: #849087;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.ngo-request-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.ngo-request-meta span {
+    color: #89958c;
+    font-size: 11px;
+}
+
+.ngo-request-meta strong {
+    font-size: 13px;
+}
+
+.ngo-status {
+    width: fit-content;
+    padding: 6px 10px;
+    border-radius: 20px;
+    text-transform: capitalize;
+}
+
+.ngo-status.pending {
+    background: #fff3dc;
+    color: #b87920;
+}
+
+.ngo-status.accepted {
+    background: #e5f5e8;
+    color: #237745;
+}
+
+.ngo-status.rejected {
+    background: #fff0ef;
+    color: #bd4949;
+}
+
+.ngo-request-message,
+.ngo-rejection-reason,
+.ngo-volunteer-info,
+.ngo-date-info {
+    grid-column: 1 / -1;
+    font-size: 12px;
+    color: #6d7d71;
+    line-height: 1.6;
+}
+
+.ngo-rejection-reason {
+    color: #bd4949;
+}
+
+.ngo-volunteer-info {
+    background: #f1f7ef;
+    padding: 10px 12px;
+    border-radius: 8px;
+}
+
+.ngo-footer {
+    margin-top: 45px;
+    padding: 20px 0;
+    border-top: 1px solid #e8eee5;
+    color: #929d94;
+    font-size: 11px;
+    text-align: center;
+}
+
+.ngo-loading {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    background: #f6f8f4;
+    color: #247a46;
+}
+
+.ngo-spinner {
+    width: 37px;
+    height: 37px;
+    border: 4px solid #dcebdc;
+    border-top-color: #247a46;
+    border-radius: 50%;
+    animation: ngo-spin 0.8s linear infinite;
+}
+
+@keyframes ngo-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 1150px) {
+    .ngo-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .ngo-food-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 800px) {
+    .ngo-sidebar {
+        width: 205px;
+    }
+
+    .ngo-main {
+        padding: 24px 20px;
+    }
+
+    .ngo-section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .ngo-search {
+        width: 100%;
+    }
+
+    .ngo-request-card {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .ngo-request-info {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 600px) {
+    .ngo-layout {
+        flex-direction: column;
+    }
+
+    .ngo-sidebar {
+        width: 100%;
+        min-height: auto;
+        padding: 13px;
+    }
+
+    .ngo-brand {
+        margin-bottom: 15px;
+    }
+
+    .ngo-sidebar-label,
+    .ngo-sidebar-bottom {
+        display: none;
+    }
+
+    .ngo-nav-item {
+        display: inline-flex;
+        width: auto;
+        margin: 0 5px 0 0;
+    }
+
+    .ngo-main {
+        padding: 20px 14px;
+    }
+
+    .ngo-topbar h1 {
+        font-size: 21px;
+    }
+
+    .ngo-welcome {
+        padding: 22px;
+    }
+
+    .ngo-welcome h2 {
+        font-size: 21px;
+    }
+
+    .ngo-welcome-icon {
+        display: none;
+    }
+
+    .ngo-stats {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .ngo-stat-card {
+        padding: 13px;
+        gap: 9px;
+    }
+
+    .ngo-stat-icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .ngo-stat-card strong {
+        font-size: 21px;
+    }
+
+    .ngo-stat-card span {
+        font-size: 10px;
+    }
+
+    .ngo-food-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ngo-request-card {
+        grid-template-columns: 1fr;
+    }
+
+    .ngo-request-info,
+    .ngo-request-message,
+    .ngo-rejection-reason,
+    .ngo-volunteer-info,
+    .ngo-date-info {
+        grid-column: auto;
+    }
+
+    .ngo-refresh {
+        padding: 10px;
+        font-size: 12px;
+    }
+}
